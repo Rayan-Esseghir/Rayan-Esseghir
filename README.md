@@ -30,6 +30,7 @@ I'm currently an undergraduate student studying Mathematics at the National High
 
 - **[My-Windows11-Setup](https://github.com/Rayan-Esseghir/My-Windows11-Setup)** — My full Windows 11 rice, from YASB bar to tiny tweaks
 - **[PageOut For Notion](https://github.com/Rayan-Esseghir/PageOut-For-Notion)** — Page Exporter For Notion
+- **[Pulse-News](https://github.com/Rayan-Esseghir/Pulse-News)** — News Website
 - **[Rayan-Esseghir](https://github.com/Rayan-Esseghir/Rayan-Esseghir)** — About Me
 
 ## Connect with me
