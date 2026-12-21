@@ -9,21 +9,20 @@ I'm currently an undergraduate student studying Mathematics at the National High
 
 ## Tech Stack
 
-### Using
+### Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c" alt="Using" />
+  <img src="https://skillicons.dev/icons?i=python,c,r,html,css,js" alt="Languages" />
 </p>
 
-### Learning
-*Object-Oriented Programming (OOP)*
+### Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=r,git,github" alt="Learning" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell,latex" alt="Tools" />
 </p>
 
 ## Language Analytics
 
 <p align="center">
-  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=Rayan-Esseghir&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&v=2"/>
+  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=Rayan-Esseghir&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&hide=jupyter%20notebook&v=3"/>
 </p>
 
 ## Featured Projects
