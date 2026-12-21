@@ -9,15 +9,13 @@ I'm currently an undergraduate student studying Mathematics at the National High
 
 ## Tech Stack
 
-### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,r,html,css,js" alt="Languages" />
-</p>
+- **Languages**
 
-### Tools
-<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,r,html,css,js" alt="Languages" />
+
+- **Tools**
+
   <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell,latex" alt="Tools" />
-</p>
 
 ## Language Analytics
 
